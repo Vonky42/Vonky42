@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Vonky42: MSc Computer &amp; Embedded Systems Engineering, TU Delft">
+<rect x="0.5" y="0.5" width="899" height="279" rx="8" fill="#0d1117" stroke="#30363d"/>
+<style>
+.seg{transform-box:fill-box;transform-origin:left center;animation:grow .55s cubic-bezier(.2,.7,.2,1) both}
+.leg{animation:fade .5s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.seg,.leg{animation:none}}
+</style>
+<g font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace">
+<text x="40" y="48" font-size="13" fill="#e6edf3">Vonky42<tspan fill="#7d8590"> / </tspan>README<tspan fill="#7d8590">.md</tspan></text>
+<text x="40" y="118" font-size="44" font-weight="700" fill="#e6edf3">Vonky42</text>
+<text x="40" y="160" font-size="16" fill="#7d8590">MSc Computer &amp; Embedded Systems Engineering, TU Delft</text>
+<line x1="40" y1="190.5" x2="860" y2="190.5" stroke="#21262d"/>
+<rect class="seg" style="animation-delay:0.15s" x="40.0" y="212" width="542.3" height="6" rx="3" fill="#3572A5"/>
+<rect class="seg" style="animation-delay:0.27s" x="586.3" y="212" width="273.7" height="6" rx="3" fill="#dea584"/>
+<g class="leg" style="animation-delay:0.35s">
+<circle cx="44" cy="243.5" r="4" fill="#3572A5"/>
+<text x="54" y="248" font-size="13" fill="#e6edf3">Python<tspan fill="#7d8590"> 66%</tspan></text>
+</g>
+<g class="leg" style="animation-delay:0.47s">
+<circle cx="162.0" cy="243.5" r="4" fill="#dea584"/>
+<text x="172.0" y="248" font-size="13" fill="#e6edf3">Rust<tspan fill="#7d8590"> 34%</tspan></text>
+</g>
+</g></svg>
