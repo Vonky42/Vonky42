@@ -25,11 +25,11 @@ OUT = Path(__file__).resolve().parents[2] / "assets"
 
 THEMES = {
     "dark": dict(
-        bg="#0d1117", border="#30363d", text="#e6edf3", dim="#7d8590", rule="#21262d",
+        text="#e6edf3", dim="#7d8590", rule="#21262d",
         other="#484f58",
     ),
     "light": dict(
-        bg="#ffffff", border="#d0d7de", text="#1f2328", dim="#656d76", rule="#d8dee4",
+        text="#1f2328", dim="#656d76", rule="#d8dee4",
         other="#afb8c1",
     ),
 }
@@ -120,48 +120,44 @@ def render(langs, t, colors):
     def color_of(lang):
         return colors.get(lang, t["other"]) if lang != "Other" else t["other"]
 
-    W, PAD = 900, 40
-    inner = W - 2 * PAD
-    H = 280 if langs else 220
+    # No frame/background/header: GitHub's README box already provides those.
+    W = 840
+    H = 172 if langs else 92
     o = []
     o.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
              f'role="img" aria-label="{escape(NAME)}: {escape(SUBTITLE)}">')
-    o.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="8" fill="{t["bg"]}" stroke="{t["border"]}"/>')
     o.append(ANIMATION_CSS)
     o.append(f'<g font-family="{FONT}">')
 
-    # header: user / README.md
-    o.append(f'<text x="{PAD}" y="48" font-size="13" fill="{t["text"]}">{escape(USER)}'
-             f'<tspan fill="{t["dim"]}"> / </tspan>README<tspan fill="{t["dim"]}">.md</tspan></text>')
     # name + subtitle
-    o.append(f'<text x="{PAD}" y="118" font-size="44" font-weight="700" fill="{t["text"]}">{escape(NAME)}</text>')
-    o.append(f'<text x="{PAD}" y="160" font-size="16" fill="{t["dim"]}">{escape(SUBTITLE)}</text>')
+    o.append(f'<text x="0" y="44" font-size="44" font-weight="700" fill="{t["text"]}">{escape(NAME)}</text>')
+    o.append(f'<text x="0" y="84" font-size="16" fill="{t["dim"]}">{escape(SUBTITLE)}</text>')
 
     if langs:
-        o.append(f'<line x1="{PAD}" y1="190.5" x2="{W-PAD}" y2="190.5" stroke="{t["rule"]}"/>')
+        o.append(f'<line x1="0" y1="112.5" x2="{W}" y2="112.5" stroke="{t["rule"]}"/>')
 
         # segmented bar
         gap, min_w = 4, 6
-        avail = inner - gap * (len(langs) - 1)
+        avail = W - gap * (len(langs) - 1)
         widths = [max(min_w, share * avail) for _, share in langs]
         scale = avail / sum(widths)
-        x = PAD
+        x = 0
         for i, w in enumerate(widths):
             w *= scale
             color = color_of(langs[i][0])
             o.append(f'<rect class="seg" style="animation-delay:{0.15 + i * STAGGER:.2f}s" '
-                     f'x="{x:.1f}" y="212" width="{w:.1f}" height="6" rx="3" fill="{color}"/>')
+                     f'x="{x:.1f}" y="134" width="{w:.1f}" height="6" rx="3" fill="{color}"/>')
             x += w + gap
 
         # legend
-        x, fs = PAD, 13
+        x, fs = 0, 13
         char_w = fs * 0.6
         for i, (lang, share) in enumerate(langs):
             color = color_of(lang)
             pct = f"{max(1, round(share * 100))}%"
             o.append(f'<g class="leg" style="animation-delay:{0.35 + i * STAGGER:.2f}s">')
-            o.append(f'<circle cx="{x+4}" cy="243.5" r="4" fill="{color}"/>')
-            o.append(f'<text x="{x+14}" y="248" font-size="{fs}" fill="{t["text"]}">{escape(lang)}'
+            o.append(f'<circle cx="{x+4}" cy="161.5" r="4" fill="{color}"/>')
+            o.append(f'<text x="{x+14}" y="166" font-size="{fs}" fill="{t["text"]}">{escape(lang)}'
                      f'<tspan fill="{t["dim"]}"> {pct}</tspan></text>')
             o.append('</g>')
             x += 14 + (len(lang) + 1 + len(pct)) * char_w + 26
