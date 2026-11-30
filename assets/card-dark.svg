@@ -10,34 +10,34 @@
 <text x="0" y="44" font-size="44" font-weight="700" fill="#e6edf3">Vonky42</text>
 <text x="0" y="84" font-size="16" fill="#7d8590">MSc Computer &amp; Embedded Systems Engineering, TU Delft</text>
 <line x1="0" y1="112.5" x2="840" y2="112.5" stroke="#21262d"/>
-<rect class="seg" style="animation-delay:0.15s" x="0.0" y="134" width="358.3" height="6" rx="3" fill="#3572A5"/>
-<rect class="seg" style="animation-delay:0.27s" x="362.3" y="134" width="339.6" height="6" rx="3" fill="#f34b7d"/>
-<rect class="seg" style="animation-delay:0.39s" x="705.8" y="134" width="70.7" height="6" rx="3" fill="#dea584"/>
-<rect class="seg" style="animation-delay:0.51s" x="780.6" y="134" width="29.7" height="6" rx="3" fill="#74283c"/>
-<rect class="seg" style="animation-delay:0.63s" x="814.3" y="134" width="9.6" height="6" rx="3" fill="#5686a5"/>
-<rect class="seg" style="animation-delay:0.75s" x="827.9" y="134" width="12.1" height="6" rx="3" fill="#484f58"/>
+<rect class="seg" style="animation-delay:0.15s" x="0.0" y="134" width="349.2" height="6" rx="3" fill="#3572A5"/>
+<rect class="seg" style="animation-delay:0.27s" x="353.2" y="134" width="331.0" height="6" rx="3" fill="#f34b7d"/>
+<rect class="seg" style="animation-delay:0.39s" x="688.2" y="134" width="89.7" height="6" rx="3" fill="#dea584"/>
+<rect class="seg" style="animation-delay:0.51s" x="781.9" y="134" width="29.0" height="6" rx="3" fill="#74283c"/>
+<rect class="seg" style="animation-delay:0.63s" x="814.9" y="134" width="9.4" height="6" rx="3" fill="#5686a5"/>
+<rect class="seg" style="animation-delay:0.75s" x="828.2" y="134" width="11.8" height="6" rx="3" fill="#484f58"/>
 <g class="leg" style="animation-delay:0.35s">
 <circle cx="4" cy="161.5" r="4" fill="#3572A5"/>
-<text x="14" y="166" font-size="13" fill="#e6edf3">Python<tspan fill="#7d8590"> 44%</tspan></text>
+<text x="14" y="166" font-size="13" fill="#e6edf3">Python<tspan fill="#7d8590"> 43%</tspan></text>
 </g>
 <g class="leg" style="animation-delay:0.47s">
 <circle cx="122.0" cy="161.5" r="4" fill="#f34b7d"/>
-<text x="132.0" y="166" font-size="13" fill="#e6edf3">C++<tspan fill="#7d8590"> 41%</tspan></text>
+<text x="132.0" y="166" font-size="13" fill="#e6edf3">C++<tspan fill="#7d8590"> 40%</tspan></text>
 </g>
 <g class="leg" style="animation-delay:0.59s">
 <circle cx="216.6" cy="161.5" r="4" fill="#dea584"/>
-<text x="226.6" y="166" font-size="13" fill="#e6edf3">Rust<tspan fill="#7d8590"> 9%</tspan></text>
+<text x="226.6" y="166" font-size="13" fill="#e6edf3">Rust<tspan fill="#7d8590"> 11%</tspan></text>
 </g>
 <g class="leg" style="animation-delay:0.71s">
-<circle cx="311.2" cy="161.5" r="4" fill="#74283c"/>
-<text x="321.2" y="166" font-size="13" fill="#e6edf3">Prolog<tspan fill="#7d8590"> 4%</tspan></text>
+<circle cx="319.0" cy="161.5" r="4" fill="#74283c"/>
+<text x="329.0" y="166" font-size="13" fill="#e6edf3">Prolog<tspan fill="#7d8590"> 4%</tspan></text>
 </g>
 <g class="leg" style="animation-delay:0.83s">
-<circle cx="421.4" cy="161.5" r="4" fill="#5686a5"/>
-<text x="431.4" y="166" font-size="13" fill="#e6edf3">GLSL<tspan fill="#7d8590"> 1%</tspan></text>
+<circle cx="429.2" cy="161.5" r="4" fill="#5686a5"/>
+<text x="439.2" y="166" font-size="13" fill="#e6edf3">GLSL<tspan fill="#7d8590"> 1%</tspan></text>
 </g>
 <g class="leg" style="animation-delay:0.95s">
-<circle cx="516.0" cy="161.5" r="4" fill="#484f58"/>
-<text x="526.0" y="166" font-size="13" fill="#e6edf3">Other<tspan fill="#7d8590"> 1%</tspan></text>
+<circle cx="523.8" cy="161.5" r="4" fill="#484f58"/>
+<text x="533.8" y="166" font-size="13" fill="#e6edf3">Other<tspan fill="#7d8590"> 1%</tspan></text>
 </g>
 </g></svg>
